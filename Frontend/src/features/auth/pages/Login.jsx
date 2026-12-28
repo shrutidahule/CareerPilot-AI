@@ -1,7 +1,7 @@
 import React,{useState} from 'react'
 import { useNavigate, Link } from 'react-router'
 import "../auth.form.scss"
-import { useAuth } from '../../../hooks/useAuth'
+import { useAuth } from '../hooks/useAuth'
 
 const Login = () => {
 
@@ -12,7 +12,7 @@ const Login = () => {
     const [ password, setPassword ] = useState("")
 
     const handleSubmit = async (e) => {
-        e.preventDefault()
+        e.preventDefault() 
         await handleLogin({email,password})
         navigate('/')
     }
